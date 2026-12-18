@@ -58,14 +58,14 @@ Controller  →  Service  →  Mapper
  * 学段实体
  * PeriodModel 对应数据库表 period
  *
- * @author Junbing.Chen
+ * @author ${当前机器用户，取 git config user.name 或 whoami}
  * @date YYYY-MM-DD
  */
 ```
 
 - `*Model`：写明"对应数据库表 xxx"，字段旁注释列名（`/** 学段名称 name */`）
 - `*Mapper`：接口级注释 + 非常规方法 `@param`/`@return`
-- 新增类作者统一 `@author Junbing.Chen`
+- 新增类 `@author` 取当前机器用户：`git config user.name` → fallback `whoami` → 禁止硬编码特定人名
 
 ## 2.3 Mapper 共用 Where vs Param 条件分离（强制）
 
